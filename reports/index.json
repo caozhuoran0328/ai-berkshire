@@ -1,8 +1,129 @@
 {
-  "count": 2550,
-  "published": 2340,
+  "count": 2563,
+  "published": 2353,
   "drafts": 210,
   "reports": [
+    {
+      "title": "特变电工（600089）投资研究报告 — 四大师团队综合研判",
+      "path": "reports/特变电工/最终报告.md",
+      "bucket": "公司",
+      "group": "特变电工",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "特变电工（600089）— 风险与管理层评估 · 李录视角",
+      "path": "reports/特变电工/04-风险管理层评估-李录视角.md",
+      "bucket": "公司",
+      "group": "特变电工",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "特变电工（600089）— 行业竞争分析 · 芒格视角",
+      "path": "reports/特变电工/03-行业竞争分析-芒格视角.md",
+      "bucket": "公司",
+      "group": "特变电工",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "特变电工（600089）— 财务估值分析 · 巴菲特视角",
+      "path": "reports/特变电工/02-财务估值分析-巴菲特视角.md",
+      "bucket": "公司",
+      "group": "特变电工",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "特变电工（600089）— 商业模式分析 · 段永平视角",
+      "path": "reports/特变电工/01-商业模式分析-段永平视角.md",
+      "bucket": "公司",
+      "group": "特变电工",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "思源电气（002028）投资研究报告 — 四大师团队综合研判",
+      "path": "reports/思源电气/最终报告.md",
+      "bucket": "公司",
+      "group": "思源电气",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "思源电气（002028）— 风险与管理层评估 · 李录视角",
+      "path": "reports/思源电气/04-风险管理层评估-李录视角.md",
+      "bucket": "公司",
+      "group": "思源电气",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "思源电气（002028）— 行业竞争分析 · 芒格视角",
+      "path": "reports/思源电气/03-行业竞争分析-芒格视角.md",
+      "bucket": "公司",
+      "group": "思源电气",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "思源电气（002028）— 财务估值分析 · 巴菲特视角",
+      "path": "reports/思源电气/02-财务估值分析-巴菲特视角.md",
+      "bucket": "公司",
+      "group": "思源电气",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "思源电气（002028）— 商业模式分析 · 段永平视角",
+      "path": "reports/思源电气/01-商业模式分析-段永平视角.md",
+      "bucket": "公司",
+      "group": "思源电气",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "供应链瓶颈猎手 — 主权AI（Sovereign AI）",
+      "path": "reports/bottleneck-map/主权AI-bottleneck-20261202.md",
+      "bucket": "筛选池",
+      "group": "bottleneck-map",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "五粮液（000858.SZ）投资研究报告 — 四大师团队综合研判",
       "path": "reports/五粮液/最终报告.md",
@@ -221,6 +342,17 @@
       "type": "研究",
       "date": "2026-11-12",
       "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "物理AI — 漏斗式价值投资筛选研究",
+      "path": "reports/物理AI-funnel-20261112.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-11-12",
+      "date_source": "文件名",
       "ticker": ""
     },
     {
@@ -660,6 +792,17 @@
       "series": "",
       "type": "研究",
       "date": "2026-11-12",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "北方稀土（600111.SH）投资研究报告",
+      "path": "reports/北方稀土投资研究报告.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-11",
       "date_source": "正文",
       "ticker": ""
     },
